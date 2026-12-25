@@ -200,3 +200,13 @@ nav{gap:6px;font-size:12px}
 html:not([lang=en]) #copy h1{font-size:min(4.3vw,56px)}
 #copy h1:only-child{overflow-wrap:anywhere}
 }
+
+/* InAmigos Foundation emblem, https://inamigosfoundation.org.in/logo/mark.png */
+.brand svg{flex:none;aspect-ratio:1}
+@media (prefers-reduced-motion:no-preference){
+  .brand .petals{transform-origin:50% 50%;transform-box:view-box;animation:turn 24s linear infinite}
+  .brand:is(:hover,:focus-visible) .petals{animation-play-state:paused}
+}
+@keyframes turn{to{transform:rotate(1turn)}}
+html:not(.dark) .brand svg{mix-blend-mode:multiply}
+.dark .brand svg{background:white;border-radius:50%;overflow:hidden}

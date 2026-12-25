@@ -18,7 +18,16 @@
 </head>
 <body id="top">
 <header><div class="wrap bar">
-<a class="brand" href="#about"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="10" r="7" fill="#ec672d"/><path d="M3 14Q24 16 24 43Q3 40 3 14" fill="#168167"/><path d="M47 14Q26 16 26 43Q47 40 47 14" fill="#f4ae29"/></svg><span>InAmigos<small>Foundation</small></span></a>
+<a class="brand" href="#about"><svg viewBox="0 0 640 640" aria-hidden="true">
+  <defs>
+    <clipPath id="symbol"><path d="M0 0H640V575H0Z"/></clipPath>
+    <clipPath id="letters"><path d="M245 283H400V357H245Z"/></clipPath>
+    <image id="iaf" href="assets/mark.png" x="-205" y="-145" width="1080" height="1080"/>
+  </defs>
+  <g class="petals"><use href="#iaf" clip-path="url(#symbol)"/></g>
+  <circle cx="320" cy="320" r="89" fill="white"/>
+  <use href="#iaf" clip-path="url(#letters)"/>
+</svg><span>InAmigos<small>Foundation</small></span></a>
 <nav><a href="#about">परिचय</a><a href="#projects">परियोजनाएँ</a><a href="#impact">प्रभाव</a><a href="#gallery">गैलरी</a></nav>
 <div class="tools">
 <select id="lang" aria-label="Language / भाषा / భాష"><option value="index.html">English</option><option selected value="hi.html">हिन्दी</option><option value="te.html">తెలుగు</option></select>
