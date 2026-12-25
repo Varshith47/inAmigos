@@ -2,53 +2,119 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>InAmigos Foundation | Community projects across India</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InAmigos Foundation | Projects and volunteering in India</title>
+<meta name="description" content="From a warm meal to a reading lesson, InAmigos Foundation brings volunteers together to support communities across India. The nonprofit began in Bilaspur, Chhattisgarh, in 2020.">
+<meta property="og:title" content="InAmigos Foundation • Small acts. Shared hope.">
+<meta property="og:description" content="From a warm meal to a reading lesson, InAmigos Foundation brings volunteers together to support communities across India. The nonprofit began in Bilaspur, Chhattisgarh, in 2020.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://raw.githubusercontent.com/Varshith47/inAmigos/main/assets/reading.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="hi" href="hi.html">
+<link rel="alternate" hreflang="te" href="te.html">
 <link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
 </head>
-<body>
+<body id="top">
 <header><div class="wrap bar">
 <a class="brand" href="#about"><svg viewBox="0 0 50 50" aria-hidden="true"><circle cx="25" cy="10" r="7" fill="#ec672d"/><path d="M3 14Q24 16 24 43Q3 40 3 14" fill="#168167"/><path d="M47 14Q26 16 26 43Q47 40 47 14" fill="#f4ae29"/></svg><span>InAmigos<small>Foundation</small></span></a>
-<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#impact">Impact</a></nav>
-<a class="btn" href="https://inamigosfoundation.org.in/volunteer">Volunteer <b>↗</b></a>
-</div></header>
+<nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#impact">Impact</a><a href="#gallery">Gallery</a></nav>
+<div class="tools">
+<select id="lang" aria-label="Language / भाषा / భాష"><option selected value="index.html">English</option><option value="hi.html">हिन्दी</option><option value="te.html">తెలుగు</option></select>
+<button id="theme" class="round" aria-label="Dark mode" aria-pressed="false">☾</button>
+<a class="btn" href="https://inamigosfoundation.org.in/volunteer">Volunteer <b>↗</b></a></div></div></header>
 <main>
-<section class="wrap intro" id="about">
-<div><div class="label">InAmigos Foundation</div>
+<section class="wrap intro" id="about" aria-label="InAmigos Foundation">
+<div><div aria-live="polite" aria-atomic="true" id="copy">
+<div class="label">InAmigos Foundation</div>
 <h1>Small acts.<br><em>Shared hope.</em></h1>
-<p>From a warm meal to a reading lesson, InAmigos Foundation brings volunteers together to support communities across India. The nonprofit began in Bilaspur, Chhattisgarh, in 2020.</p>
-<div class="links"><a class="btn" href="#projects">Explore projects <b>↓</b></a><a class="line" href="https://inamigosfoundation.org.in/about">Our story ↗</a></div>
-</div>
-<img src="assets/reading.png" width="1536" height="1024" alt="Illustration of a volunteer sharing a storybook with two children while a puppy sits beside them">
+<p>From a warm meal to a reading lesson, InAmigos Foundation brings volunteers together to support communities across India. The nonprofit began in Bilaspur, Chhattisgarh, in 2020.</p></div>
+<div class="links"><a class="btn" href="#projects">Explore projects <b>↓</b></a><a class="line" href="https://inamigosfoundation.org.in/about">Our story ↗</a></div></div>
+<div class="visual"><img id="art" src="assets/reading.png" alt="A volunteer reads with two children">
+<div class="controls"><button class="round prev" aria-label="Previous">←</button><span>01 / 07</span><button class="round next" aria-label="Next">→</button></div></div>
 </section>
 <section id="projects"><div class="wrap">
-<div class="label">Our projects</div><h2>Where volunteers make a difference</h2>
-<div class="grid">
-<a class="card" href="https://inamigosfoundation.org.in/causes/bachpanshala">
-<div class="topic"><svg aria-hidden="true" style="background:#dceee4;color:#12604e" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>Education<b aria-hidden="true">↗</b></div>
-<h3>BachpanShala</h3><p>Volunteers lead lessons, mentor children and share school supplies so more children can keep learning outside the classroom.</p></a>
-<a class="card" href="https://inamigosfoundation.org.in/causes/sewa">
-<div class="topic"><svg aria-hidden="true" style="background:#ffe2cd;color:#a84319" viewBox="0 0 24 24"><path d="M2 12H22Q21 21 12 21Q3 21 2 12ZM7 9C10 6 4 6 7 3M12 9C15 6 9 6 12 3M17 9C20 6 14 6 17 3"/></svg>Food & clothing<b aria-hidden="true">↗</b></div>
-<h3>Sewa</h3><p>Food and clothing drives help families meet immediate needs, from a meal today to clothes for the colder months.</p></a>
-<a class="card" href="https://inamigosfoundation.org.in/causes/jeev">
-<div class="topic"><svg aria-hidden="true" style="background:#ffedb8;color:#88500b" viewBox="0 0 24 24"><path d="M5 18Q5 16 9 12Q12 9 15 12Q19 16 19 18Q19 22 14 20Q12 19 10 20Q5 22 5 18ZM4 8a1.6 2 0 1 0 .01 0M9 3a1.6 2.3 0 1 0 .01 0M15 3a1.6 2.3 0 1 0 .01 0M20 8a1.6 2 0 1 0 .01 0"/></svg>Animal welfare<b aria-hidden="true">↗</b></div>
-<h3>Jeev</h3><p>Volunteers feed stray animals and help those in danger find rescue and shelter, giving them a safer place to recover.</p></a>
-<a class="card" href="https://inamigosfoundation.org.in/causes/udaan">
-<div class="topic"><svg aria-hidden="true" style="background:#fce1d8;color:#a84319" viewBox="0 0 24 24"><path d="M12 22V10M4 7Q12 17 20 7M12 2a3 3 0 1 0 .01 0M3 14Q4 20 12 20Q20 20 21 14"/></svg>Women’s empowerment<b aria-hidden="true">↗</b></div>
-<h3>Udaan</h3><p>Women build practical skills and learn how to start a business, opening up new ways to earn an independent income.</p></a>
-<a class="card" href="https://inamigosfoundation.org.in/causes/prakriti">
-<div class="topic"><svg aria-hidden="true" style="background:#dceee4;color:#12604e" viewBox="0 0 24 24"><path d="M12 22V14Q12 5 22 4Q22 14 12 14ZM12 17Q2 17 2 8Q12 8 12 17"/></svg>Environment<b aria-hidden="true">↗</b></div>
-<h3>Prakriti</h3><p>Neighbours plant trees, clean shared spaces and learn conservation practices they can continue after a drive ends.</p></a>
-<a class="card" href="https://inamigosfoundation.org.in/causes/vikas">
-<div class="topic"><svg aria-hidden="true" style="background:#ffedb8;color:#88500b" viewBox="0 0 24 24"><path d="M3 7H21V20H3ZM8 7V4H16V7M3 12Q12 16 21 12M12 13V16"/></svg>Career skills<b aria-hidden="true">↗</b></div>
-<h3>Vikas</h3><p>Internships give young people a chance to practise workplace skills and build experience they can discuss in job interviews.</p></a>
+<div class="label">Our projects</div>
+<h2>Where volunteers make a difference</h2>
+<div class="filters">
+<select id="filter" aria-label="Filter projects"><option value="">All projects</option><option value="bachpanshala">Education</option><option value="sewa">Food & clothing</option><option value="jeev">Animal welfare</option><option value="udaan">Women’s empowerment</option><option value="prakriti">Environment</option><option value="vikas">Career skills</option></select>
+<button class="line" id="chooser">Choose your cause ↗</button></div>
+<div class="grid"><article class="card" id="bachpanshala">
+<div class="topic"><svg aria-hidden="true" style="background:#dceee4;color:#12604e" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20"/></svg>Education</div>
+<h3>BachpanShala</h3><p>Volunteers lead lessons, mentor children and share school supplies so more children can keep learning outside the classroom.</p>
+<details><summary>How to help</summary><p>Read a story with a child or help organise notebooks for a session.</p>
+<a href="https://inamigosfoundation.org.in/causes/bachpanshala">Official project ↗</a> · <a href="https://wa.me/?text=Discover%20%23InAmigos%20%23BachpanShala%20https%3A%2F%2Finamigosfoundation.org.in%2Fcauses%2Fbachpanshala">WhatsApp ↗</a></details></article>
+<article class="card" id="sewa">
+<div class="topic"><svg aria-hidden="true" style="background:#ffe2cd;color:#a84319" viewBox="0 0 24 24"><path d="M2 12H22Q21 21 12 21Q3 21 2 12ZM7 9C10 6 4 6 7 3M12 9C15 6 9 6 12 3M17 9C20 6 14 6 17 3"/></svg>Food & clothing</div>
+<h3>Sewa</h3><p>Food and clothing drives help families meet immediate needs, from a meal today to clothes for the colder months.</p>
+<details><summary>How to help</summary><p>Ask the team which clothes are needed before organising a collection.</p>
+<a href="https://inamigosfoundation.org.in/causes/sewa">Official project ↗</a> · <a href="https://wa.me/?text=Discover%20%23InAmigos%20%23Sewa%20https%3A%2F%2Finamigosfoundation.org.in%2Fcauses%2Fsewa">WhatsApp ↗</a></details></article>
+<article class="card" id="jeev">
+<div class="topic"><svg aria-hidden="true" style="background:#ffedb8;color:#88500b" viewBox="0 0 24 24"><path d="M5 18Q5 16 9 12Q12 9 15 12Q19 16 19 18Q19 22 14 20Q12 19 10 20Q5 22 5 18ZM4 8a1.6 2 0 1 0 .01 0M9 3a1.6 2.3 0 1 0 .01 0M15 3a1.6 2.3 0 1 0 .01 0M20 8a1.6 2 0 1 0 .01 0"/></svg>Animal welfare</div>
+<h3>Jeev</h3><p>Volunteers feed stray animals and help those in danger find rescue and shelter, giving them a safer place to recover.</p>
+<details><summary>How to help</summary><p>Ask a local team about feeding rounds or materials for temporary shelters.</p>
+<a href="https://inamigosfoundation.org.in/causes/jeev">Official project ↗</a> · <a href="https://wa.me/?text=Discover%20%23InAmigos%20%23Jeev%20https%3A%2F%2Finamigosfoundation.org.in%2Fcauses%2Fjeev">WhatsApp ↗</a></details></article>
+<article class="card" id="udaan">
+<div class="topic"><svg aria-hidden="true" style="background:#fce1d8;color:#a84319" viewBox="0 0 24 24"><path d="M12 22V10M4 7Q12 17 20 7M12 2a3 3 0 1 0 .01 0M3 14Q4 20 12 20Q20 20 21 14"/></svg>Women’s empowerment</div>
+<h3>Udaan</h3><p>Women build practical skills and learn how to start a business, opening up new ways to earn an independent income.</p>
+<details><summary>How to help</summary><p>Offer to lead a practical workshop on pricing or budgeting.</p>
+<a href="https://inamigosfoundation.org.in/causes/udaan">Official project ↗</a> · <a href="https://wa.me/?text=Discover%20%23InAmigos%20%23Udaan%20https%3A%2F%2Finamigosfoundation.org.in%2Fcauses%2Fudaan">WhatsApp ↗</a></details></article>
+<article class="card" id="prakriti">
+<div class="topic"><svg aria-hidden="true" style="background:#dceee4;color:#12604e" viewBox="0 0 24 24"><path d="M12 22V14Q12 5 22 4Q22 14 12 14ZM12 17Q2 17 2 8Q12 8 12 17"/></svg>Environment</div>
+<h3>Prakriti</h3><p>Neighbours plant trees, clean shared spaces and learn conservation practices they can continue after a drive ends.</p>
+<details><summary>How to help</summary><p>Join a clean-up or plan regular watering after a planting day.</p>
+<a href="https://inamigosfoundation.org.in/causes/prakriti">Official project ↗</a> · <a href="https://wa.me/?text=Discover%20%23InAmigos%20%23Prakriti%20https%3A%2F%2Finamigosfoundation.org.in%2Fcauses%2Fprakriti">WhatsApp ↗</a></details></article>
+<article class="card" id="vikas">
+<div class="topic"><svg aria-hidden="true" style="background:#ffedb8;color:#88500b" viewBox="0 0 24 24"><path d="M3 7H21V20H3ZM8 7V4H16V7M3 12Q12 16 21 12M12 13V16"/></svg>Career skills</div>
+<h3>Vikas</h3><p>Internships give young people a chance to practise workplace skills and build experience they can discuss in job interviews.</p>
+<details><summary>How to help</summary><p>Offer to review a résumé or practise interview questions with an intern.</p>
+<a href="https://inamigosfoundation.org.in/causes/vikas">Official project ↗</a> · <a href="https://wa.me/?text=Discover%20%23InAmigos%20%23Vikas%20https%3A%2F%2Finamigosfoundation.org.in%2Fcauses%2Fvikas">WhatsApp ↗</a></details></article>
 </div></div></section>
-<section id="impact"><div class="wrap split">
-<div><div class="label">Community impact</div><h2>What happens after a drive?</h2></div>
-<div><p>A meal helps someone through the day. A notebook gives a child space to practise long after a lesson ends. InAmigos pairs immediate help with opportunities to learn and earn.</p><p>See volunteers in action in the foundation’s food distribution videos and its Project Prakriti presentation at the 2025 Social Impact Awards.</p>
-<a class="line" href="https://www.youtube.com/channel/UC9mj2X4Sc_im-Q1OC3cDC8w">Watch on YouTube ↗</a></div></div></section>
-<section class="join"><div class="wrap split"><div><h2>Give your time.</h2><p>New to volunteering? Choose remote or on-the-ground work and tell the team how you’d like to help.</p></div>
-<a class="btn" href="https://inamigosfoundation.org.in/volunteer">Become a volunteer <b>↗</b></a></div></section>
+<section id="impact" class="wrap block">
+<div class="label">Community impact</div>
+<h2>What changes over time?</h2>
+<div class="stats">
+<div><strong data-count="900">900+</strong> women reached through Udaan</div>
+<div><strong data-count="1000">1,000+</strong> internships through Vikas</div>
+<div><strong data-count="30000">30,000+</strong> interns onboarded through Vikas</div></div>
+<a class="source" href="https://inamigosfoundation.org.in/stories-of-change">Figures reported in the foundation’s project stories ↗</a>
+</section>
+<section id="gallery" class="tint block"><div class="wrap">
+<div class="label">Photo gallery</div><h2>Six causes in pictures</h2>
+<div class="grid photos"><button data-name="BachpanShala"><img loading="lazy" src="assets/bachpanshala.png" alt="Books and an apple"><span>BachpanShala ⤢</span></button>
+<button data-name="Sewa"><img loading="lazy" src="assets/sewa.jpg" alt="Supplies being unloaded"><span>Sewa ⤢</span></button>
+<button data-name="Jeev"><img loading="lazy" src="assets/jeev.jpg" alt="A puppy in the grass"><span>Jeev ⤢</span></button>
+<button data-name="Udaan"><img loading="lazy" src="assets/udaan.jpg" alt="A woman using a sewing machine"><span>Udaan ⤢</span></button>
+<button data-name="Prakriti"><img loading="lazy" src="assets/prakriti.jpg" alt="Hands holding a seedling"><span>Prakriti ⤢</span></button>
+<button data-name="Vikas"><img loading="lazy" src="assets/vikas.png" alt="A team discussion"><span>Vikas ⤢</span></button>
+</div>
+<a class="source" href="https://inamigosfoundation.org.in/gallery">Illustrative photos via Unsplash • View the foundation gallery ↗</a>
+</div></section>
+<section class="wrap block">
+<div class="label">#InAmigos</div><h2>Wall of Kindness</h2>
+<div class="stories">
+<article><h3>Jeev</h3><p>After feeding street animals, volunteers stay to play with them. The team also builds temporary shelters and sometimes finds animals a new home.</p><a class="line" href="https://inamigosfoundation.org.in/blog/project-jeev-save-a-life">Read the story ↗</a></article>
+<article><h3>Prakriti</h3><p>The Prakriti team took its volunteers’ conservation work to the finals of SPJIMR’s 2025 Social Impact Awards. Watch their presentation.</p><a class="line" href="#watch">Watch the film ↓</a></article>
+</div>
+<div id="watch" class="split"><div><div class="label">#ProjectPrakriti</div><h3>Campaign films</h3>
+<select id="movie" aria-label="Choose a video"><option value="Wv50y2ahHls">Prakriti • SPJIMR 2025</option><option value="uploads">Foundation uploads</option></select>
+<a class="source" id="youtube" href="https://www.youtube.com/watch?v=Wv50y2ahHls">Open on YouTube ↗</a></div>
+<div id="player"><button class="btn">▶ Play on this page</button></div></div>
+</section>
+<section class="tint"><div class="wrap split">
+<div><div class="label">FAQ</div><h2>Before you join</h2></div>
+<div>
+<details><summary>Do I need experience?</summary>No. Tell the volunteer team what interests you and how much time you can give.</details>
+<details><summary>Can I help from home?</summary>Yes. The foundation offers remote and in-person roles. Ask about current openings when you apply.</details>
+<details><summary>How do I donate?</summary><a href="https://inamigosfoundation.org.in/donate">Use the foundation’s donation page. This awareness site collects no payments. ↗</a></details></div></div></section>
+<section class="join"><div class="wrap split"><div><h2>Give your time.</h2><p>Choose a cause and tell the team how you’d like to help.</p></div>
+<div class="links"><a class="btn" href="https://inamigosfoundation.org.in/volunteer">Volunteer ↗</a><a class="line" href="https://inamigosfoundation.org.in/donate">Donate ↗</a></div></div></section>
 </main>
-<footer class="wrap"><span>Awareness page by Nimma Varshith Reddy</span><a href="https://inamigosfoundation.org.in/causes">Official project directory ↗</a><strong>#InAmigos</strong></footer>
+<footer class="wrap"><div><a href="https://inamigosfoundation.org.in/contact">InAmigos Foundation • Bilaspur, Chhattisgarh ↗</a><br><a href="mailto:inamigosfoundation@gmail.com">inamigosfoundation@gmail.com</a> · <a href="tel:+916267309902">+91 626 730 9902</a></div>
+<div><a href="https://www.youtube.com/channel/UC9mj2X4Sc_im-Q1OC3cDC8w">YouTube</a> · <a href="https://www.instagram.com/explore/tags/inamigos/">#InAmigos</a> · <a href="https://wa.me/?text=InAmigos%20Foundation%20https%3A%2F%2Finamigosfoundation.org.in%2Fvolunteer">WhatsApp ↗</a></div>
+<span>Awareness page by Nimma Varshith Reddy</span></footer>
+<a href="#top" class="round" id="back" hidden aria-label="Back to top">↑</a>
+<dialog id="quiz"><button class="round close" aria-label="Close">×</button><h3>What do you enjoy?</h3><div class="choices"><button value="bachpanshala">Teaching children →</button><button value="sewa">Organising supplies →</button><button value="jeev">Caring for animals →</button><button value="udaan">Supporting women entrepreneurs →</button><button value="prakriti">Planting trees →</button><button value="vikas">Mentoring young adults →</button></div></dialog>
+<dialog id="light"><button class="round close" aria-label="Close">×</button><img alt=""><div class="controls"><button class="round prev" aria-label="Previous">←</button><span aria-live="polite"></span><button class="round next" aria-label="Next">→</button></div></dialog>
 </body></html>
