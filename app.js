@@ -8,7 +8,7 @@ const photos = all('.photos button');
 function dark(on) {
   document.documentElement.classList.toggle('dark',on);
   $('#theme').setAttribute('aria-pressed',String(on));
-  $('#theme').textContent = on ? '☀' : 'dark';
+  $('#theme').textContent = on ? '☀' : '☾';
 }
 try { dark(localStorage.getItem('inamigos-theme')==='dark'); } catch {}
 $('#theme').onclick = () => {
